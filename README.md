@@ -13,6 +13,7 @@ An interactive data analysis dashboard built using Python, Streamlit, Pandas, an
 ### Top Genres
 ![Top Genres](screenshots/Topgenres1.png)
 
+### Top Genres Analysis
 ![Top Genres Analysis](screenshots/Topgenres2.png)
 
 ## 🚀 Project Overview
